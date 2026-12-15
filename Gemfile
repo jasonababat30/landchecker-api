@@ -51,4 +51,4 @@ group :development, :test do
   gem "rspec-rails"
 end
 
-gem "jwt", "~> 3.3"
+gem "jwt", "~> 3.4"
